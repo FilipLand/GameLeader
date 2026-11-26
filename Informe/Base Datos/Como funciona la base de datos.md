@@ -1,5 +1,3 @@
-¡Claro\! Te lo explico de forma sencilla y práctica basándome en el modelo de **GameLeader**.
-
 ### **1\. Cómo funciona la tabla** follows **(Grafo social)**
 
 Esta tabla sirve para saber **quién sigue a quién** dentro de la plataforma. Es una relación de usuarios con otros usuarios (muchos a muchos):
